@@ -9,3 +9,12 @@ The analytical tool for auditors has been developed using the following fundamen
 - **Secure access:** the solution ensures the separation of user rights to access functions and data;
 - **Interoperability:** the interface is completely understood, to work with other tools or systems in present or in the future and exchange information with one another based on application  program interfaces (APIs).
 
+Architecture of the developed analytical tool for auditors is described in Figure 1.
+
+_Figure 1 Data analytics application architecture_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data%20analytics%20application%20architecture.png)
+
+**Suggested infrastructure components which were not covered by the project, however, recommended as next steps in the tool’s development*
+
+
