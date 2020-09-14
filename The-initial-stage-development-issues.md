@@ -1,3 +1,0 @@
-At the start of the project the project team faced the issue that relates to the **access to the experts** who could accurately describe the current state of the existing eProcurement systems and databases. It was not known whether this would be provided, or whether for example, the team risked being provided with out-of-data information on the systems.
-
-It has to be taken into account, that **gaining adequate access** to public procurement data and systems, together with the expertise, **is required** to understand these systems in order **to avoid potential political blocks** to the project.
