@@ -6,6 +6,13 @@
 
 ## Background
 ------
+Electronic procurement is a means to enhance the efficiency of public procurement, inter alia, by reducing transaction costs for buyers and sellers. In addition, it helps to increase public tenders’ transparency, which makes participation in public procurement more attractive for the private sector and small and medium-sized enterprises (SMEs) and can, therefore, increase competition for public contracts as well as improve transparency. Several countries in the EBRD region have introduced eProcurement as a part of their anti-corruption reform agendas, including the Kyrgyz Republic. Introducing eProcurement requires revising the approach to monitoring and audit of procurement procedures, to fit new regulatory structures, and the legal and institutional framework incorporated into the eProcurement system.
+
+Auditing procurement procedures conducted electronically requires a different approach from auditing manual, paper-based public procurement process. Firstly, a data-driven audit methodology based on indicators must be established. Secondly, a standard for automatic electronic data collection from eProcurement systems used for transactions needs to be developed. Thirdly, when appropriate transaction data is extracted from eProcurement systems, auditors require access to electronic tools supporting data processing and compliance and performance analysis. Finally, auditors need to be trained to work with a data-driven audit process, to execute their work accurately using new methodologies, tools and procedures.
+
+Therefore, introducing audit procedures for eProcurement tenders requires a careful analysis of special characteristics of eProcurement procedures that may have an impact on audit procedures, followed by the development of special standards and a designated methodology that takes into consideration the features pertaining to electronic public tenders. 
+
+Globally, several countries have successfully developed and implemented eProcurement audit; however, these include mainly Latin American region countries, with EBRD countries having no direct access to their international good practice. A technical cooperation proposal has therefore been developed by the EBRD, to design a new audit methodology for digitally conducted public procurements that is suitable for EBRD countries, to develop online tools for auditors to implement this methodology and to pilot methodology and tools in selected EBRD countries of operations. 
 
 ## Objectives of the project
 ------
