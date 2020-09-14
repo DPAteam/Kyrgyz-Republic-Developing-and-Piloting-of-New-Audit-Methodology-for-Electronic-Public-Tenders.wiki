@@ -8,11 +8,11 @@ The model methodology provides auditors with information on the conceptual found
 
 ### Adopted methodology for the Kyrgyz Republic Chamber of Accounts public procurements audit purposes
 
-The EBRD, together with the KR CA representatives, adopted the concept of a model methodology for auditing digital public procurements and adapted it for the jurisdiction of the Kyrgyz Republic. The KR CA, together with the EBRD’s consultants, piloted the adopted methodology for five audits of contracting authorities in the Kyrgyz Republic and the analytical tools to support the application of the methodology and trained 50 auditors for the pilot. The adopted methodology consists of: 
+The EBRD, together with the [KR CA](https://www.esep.kg/index.php?option=com_content&view=featured&Itemid=131&lang=kg) representatives, adopted the concept of a model methodology for auditing digital public procurements and adapted it for the jurisdiction of the Kyrgyz Republic. The [KR CA](https://www.esep.kg/index.php?option=com_content&view=featured&Itemid=131&lang=kg), together with the EBRD’s consultants, piloted the adopted methodology for five audits of contracting authorities in the Kyrgyz Republic and the analytical tools to support the application of the methodology and trained 50 auditors for the pilot. The adopted methodology consists of: 
 
 ***Methodology for Risk Indicators and Red Flags***
 
-Auditors analyse eProcurement data to decide where risks, impacting the procurements objectives, are located using automated risk indicators and “red-flags” which are a useful, quick, and reliable type of analytics. The project developed a set of 32 risk indicators, and “Red-Flags” for the KR CA needs which are calculated using algorithms which identify transaction data patterns and provide an analysis of what is deemed to be risky.  Each indicator has a profile with information about eProcurement transaction data used for calculation, potential risk it may detect, risk level, procurement type and stage an indicator is applied to. 
+Auditors analyse eProcurement data to decide where risks, impacting the procurements objectives, are located using automated risk indicators and “red-flags” which are a useful, quick, and reliable type of analytics. The project developed a set of 32 risk indicators, and “Red-Flags” for the [KR CA](https://www.esep.kg/index.php?option=com_content&view=featured&Itemid=131&lang=kg) needs which are calculated using algorithms which identify transaction data patterns and provide an analysis of what is deemed to be risky. Each indicator has a profile with information about eProcurement transaction data used for calculation, potential risk it may detect, risk level, procurement type and stage an indicator is applied to. 
 
 ***Methodology for procurement transaction prioritising by risk***
 
@@ -20,7 +20,7 @@ Auditors can select a date range and quickly retrieve the list of filtered trans
 
 ***Methodology for contracting authorities prioritisation by risk***
 
-The methodology allows auditors to assess the level of risk for each contracting authority using the eProcurement system for a selected period.  The contracting authorities are compared by aggregated information about procurement transactions, with and without risk, and those with riskier procurement profiles are prioritised to the top. This process also allows flexible and adjustable prioritisation parameters.  The auditors may consider the prioritisation outcomes when performing overall procurement system risk assessment and deciding on the annual audit plan. 
+The methodology allows auditors to assess the level of risk for each contracting authority using the eProcurement system for a selected period. The contracting authorities are compared by aggregated information about procurement transactions, with and without risk, and those with riskier procurement profiles are prioritised to the top. This process also allows flexible and adjustable prioritisation parameters. The auditors may consider the prioritisation outcomes when performing overall procurement system risk assessment and deciding on the annual audit plan. 
 
 ***Automated scoring methodology embedded into the audit checklists***
  
