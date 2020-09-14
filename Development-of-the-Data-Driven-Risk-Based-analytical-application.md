@@ -26,7 +26,7 @@ The public procurement reform in the Kyrgyz Republic has been ongoing for severa
 
 * **OCDS export tool and OCDS database**
 
-A module that integrates with the Kyrgyz Republic eProcurement system Central Database through a dedicated API and enables the downloading of public procurement data required for automated risk indicator calculation. It also performs the data conversion to the OCDS structure and stores standardised, cleaned and structured OCDS data in a centralised database. 
+A module that integrates with the Kyrgyz Republic eProcurement system Central Database through a dedicated [API](http://ocds.zakupki.gov.kg/api/tendering) and enables the downloading of public procurement data required for automated risk indicator calculation. It also performs the data conversion to the [OCDS](https://standard.open-contracting.org/latest/en/) structure and stores standardised, cleaned and structured [OCDS](https://standard.open-contracting.org/latest/en/) data in a centralised database. 
 
 **Analytical Application**
 
@@ -36,7 +36,7 @@ The module performs automatic identification of risks using algorithms for analy
 
 * **Prioritisation module**
 
-This module retrieves the results of eProcurement transactions’ risk indicator calculations from the risks calculation engine and other required data from the OCDS relational database. It performs risky transactions queueing as described by the methodology. This module allows users to change prioritisation settings and quickly get new results. The resulted analytical data is displayed via a web UI for the analysis and further processing.
+This module retrieves the results of eProcurement transactions’ risk indicator calculations from the risks calculation engine and other required data from the [OCDS](https://standard.open-contracting.org/latest/en/) relational database. It performs risky transactions queueing as described by the methodology. This module allows users to change prioritisation settings and quickly get new results. The resulted analytical data is displayed via a web UI for the analysis and further processing.
  
 * **Checklists module**
 
@@ -45,4 +45,3 @@ This module allows auditors to create and tailor a checklist for contracting aut
 **User interface**
 
 The web UI is designed for auditors working with the results of the calculation of automatic risk indicators and with checklists. This web page consists of various information indicators, charts and tabular data that use the results of the calculation of automatic risk indicators and transactional public procurement data as data sources. It includes filtering tools to drill down on the displayed data in accordance with the requirements of the end-user. Also, part of the interface allows managing the checklists during the audit activities through the auditor’s workspace developed as a part of the web UI.
-
