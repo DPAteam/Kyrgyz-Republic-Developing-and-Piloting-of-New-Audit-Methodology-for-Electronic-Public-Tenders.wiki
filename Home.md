@@ -17,7 +17,7 @@ Globally, several countries have successfully developed and implemented eProcure
 ## Objectives of the project
 ------
 - To design a new model audit methodology for digital public procurement based on [OECD](https://www.oecd.org) guidance and international best practice;
-- To enable data-driven audit of public procurement in the Kyrgyz Republic through a pilot of the new audit methodology with [the KR CA](https://www.esep.kg/index.php?option=com_content&view=featured&Itemid=131&lang=kg).
+- To enable data-driven audit of public procurement in the Kyrgyz Republic through a pilot of the new audit methodology with the [KR CA](https://www.esep.kg/index.php?option=com_content&view=featured&Itemid=131&lang=kg).
 
 ## Additional information
 ------
