@@ -9,7 +9,7 @@ The analytical tool for auditors has been developed using the following fundamen
 - **Secure access:** the solution ensures the separation of user rights to access functions and data;
 - **Interoperability:** the interface is completely understood, to work with other tools or systems in present or in the future and exchange information with one another based on application  program interfaces (APIs).
 
-Architecture of the developed analytical tool for auditors is described in Figure 1.
+The developed architecture of the new analytical tool for auditors is described below and visually represented in Figure 1.
 
 _Figure 1 Data analytics application architecture_
 
@@ -17,4 +17,31 @@ _Figure 1 Data analytics application architecture_
 
 **Suggested infrastructure components which were not covered by the project, however, recommended as next steps in the tool’s development*
 
+**Input data**
+
+* **eProcurement system (ePS)**
+
+The public procurement reform in the Kyrgyz Republic has been ongoing for several years, legislative changes were made and an [electronic public procurement portal](www.zakupki.gov.kg) was created. The Kyrgyz Republic is on the track of becoming yet another country to adopt e-procurement fully. The ePS is still developing and needs to overcome a lot of challenges. However,  the Government of the Kyrgyz Republic is actively introducing IT technologies into all business processes in the state administration, and electronic public procurement is one of the essential directions in the field of digital transformation.
+
+* **OCDS export tool and OCDS database**
+
+A module that integrates with the Kyrgyz Republic eProcurement system Central Database through a dedicated API and enables the downloading of public procurement data required for automated risk indicator calculation. It also performs the data conversion to the OCDS structure and stores standardised, cleaned and structured OCDS data in a centralised database. 
+
+**Analytical Application**
+
+* **The automated risk calculation module**
+
+The module performs automatic identification of risks using algorithms for analysing historical data of eProcurement transactions. It models a set of data scenarios and relationships between them, named as a normal and risky scenario. This module can quickly process a significant volume of event data and provide low-latency queries on top of the data. It analyses real-time procurement data by querying this data from the sources in line with coded algorithms and methodology. Queries results are stored inside the module together with each procedure and indicator calculations history. The module calculates each transaction risk level rank and expected value rank. The prioritisation module subsequently uses this information.
+
+* **Prioritisation module**
+
+This module retrieves the results of eProcurement transactions’ risk indicator calculations from the risks calculation engine and other required data from the OCDS relational database. It performs risky transactions queueing as described by the methodology. This module allows users to change prioritisation settings and quickly get new results. The resulted analytical data is displayed via a web UI for the analysis and further processing.
+ 
+* **Checklists module**
+
+This module allows auditors to create and tailor a checklist for contracting authorities and their transactions audit and supports the proper documenting and storage of the information collected during the audit.
+
+**User interface**
+
+The web UI is designed for auditors working with the results of the calculation of automatic risk indicators and with checklists. This web page consists of various information indicators, charts and tabular data that use the results of the calculation of automatic risk indicators and transactional public procurement data as data sources. It includes filtering tools to drill down on the displayed data in accordance with the requirements of the end-user. Also, part of the interface allows managing the checklists during the audit activities through the auditor’s workspace developed as a part of the web UI.
 
