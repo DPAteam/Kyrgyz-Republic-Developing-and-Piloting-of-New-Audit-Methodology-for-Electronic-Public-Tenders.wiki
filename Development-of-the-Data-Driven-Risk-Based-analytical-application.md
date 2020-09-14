@@ -3,6 +3,7 @@ Another EBRD public procurement technical cooperation project implemented a solu
 **The analytical tool for auditors** has been designed to **access this OCDS database directly through an Application Programming Interface (API)**. The modules allow users to analyse the eProcurement data for audit purposes in accordance with the methodology and the auditors can analyse the data, using the dedicated UI, by many different combinations of risk. The comparative analysis of public tenders and contracting authorities is available by risk and by their performance. The semi-automated audit checklist, which analyses eProcurement transactions and risk information to support audit execution, has been developed. The overall result is that auditors have direct access to eProcurement transaction information assessed by automated indicators for potential irregularities and risks and can use it throughout the whole audit cycle. 
 
 <ins>***Development of the Data-Driven Risk-Based analytical application***</ins>
+
 The analytical tool for auditors has been developed using the following fundamental principles:  
 - **Modularity:** decomposition into functional modules with the possibility of subsequent parallel development, implementation and maintenance of individual components;
 - **Openness:** the use of open data, standards (OCDS) and open source principles;
