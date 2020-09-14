@@ -6,6 +6,11 @@
 
 ## Background
 
+## Objectives of the project
+------
+- To design a new model audit methodology for digital public procurement based on OECD guidance and international best practice;
+- To enable data-driven audit of public procurement in the Kyrgyz Republic through a pilot of the new audit methodology with the KR CA.
+
 ## Additional information
 ------
 - [GitHub repository](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders)
