@@ -6,7 +6,7 @@
 
 ## Background
 
-## ## Additional information
+## Additional information
 ------
 - [GitHub repository](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders)
 - [Summary case study](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/SUMMARY_CASE_STUDY.pptx)
