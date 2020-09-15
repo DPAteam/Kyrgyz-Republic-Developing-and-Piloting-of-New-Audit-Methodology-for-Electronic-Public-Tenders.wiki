@@ -62,10 +62,16 @@ _Figure 13 Risk assessment - Tenders (part 4)_
 
 ![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Tenders_table.png)
 
-4. **Risk assessment settings panel**
+4. **Risk assessment - Risk assessment settings panel**
 
 Using this page user can configure the prioritization mechanism by changing the value of the parameters.
 
-_Figure 14 Risk assessment settings panel_
+_Figure 14 Risk assessment - Risk assessment settings panel_
 
 ![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Risk_assessment_settings_panel.png)
+
+5. **Checklists - Pattern library**
+
+_Figure 15 Checklists - Pattern library_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Pattern_library.png)
