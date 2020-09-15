@@ -20,7 +20,7 @@ _Figure 4 Home page (part 4)_
 
 2. **Risk Assessment - Procuring Entities**
 
-Using this page, the auditor can assess the level of risk of the contracting authorities (CAs) and, on the basis of this evaluation, select a list of CAs for further audit.
+Using this page, the auditor can assess the level of risk of the contracting authorities (CAs) and, on the basis of this evaluation, select a list of CAs for further audit. Page can be divided into tree functional parts: the top part of the page (Figure 5) - contains KPIs and a number of filters for easy search; bottom part of the page with analytical information (Figures 6-8) - represents the analytics on the TOP-10 CAs by different dimensions in terms of riskiness using diagrams; another bottom part of the page in the table view (Figure 9) - can be switched to present detailed information on CAs in terms of riskiness, also, an audit can be initiated from here.
 
 _Figure 5 Risk Assessment - Procuring Entities (part 1)_
 
