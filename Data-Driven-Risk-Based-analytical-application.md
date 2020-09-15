@@ -41,3 +41,23 @@ _Figure 8 Risk Assessment - Procuring Entities (part 4)_
 _Figure 9 Risk Assessment - Procuring Entities (part 5)_
 
 ![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/CA_table.png)
+
+3. **Risk Assessment - Tenders**
+
+Using this page, the auditor may draw up a selection of tenders of the specific procuring entity for further audit. Some statistical and analytical information is presented on the page, using KPIs and charts (Figures 10-12). This page provides table (Figure 13) as well in order to display detailed information about tenders in terms of riskiness, also, an audit can be initiated from here.
+
+_Figure 10 Risk Assessment - Tenders (part 1)_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Tenders_part_1.png)
+
+_Figure 11 Risk Assessment - Tenders (part 2)_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Tenders_part_2.png)
+
+_Figure 12 Risk Assessment - Tenders (part 3)_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Tenders_part_3.png)
+
+_Figure 13 Risk Assessment - Tenders (part 4)_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Tenders_table.png)
