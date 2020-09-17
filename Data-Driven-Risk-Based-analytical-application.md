@@ -64,7 +64,7 @@ _Figure 13 Risk assessment - Tenders (part 4)_
 
 4. **Risk assessment - Risk assessment settings panel**
 
-Using this page user can configure the prioritization mechanism by changing the value of the parameters.
+Using this page, user can configure the prioritization mechanism by changing the value of the parameters.
 
 _Figure 14 Risk assessment - Risk assessment settings panel_
 
@@ -72,6 +72,24 @@ _Figure 14 Risk assessment - Risk assessment settings panel_
 
 5. **Checklists - Pattern library**
 
+Using this page, the auditor can view all the basic checklist patterns and manage his own created patterns of the checklists.
+
 _Figure 15 Checklists - Pattern library_
 
 ![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Pattern_library.png)
+
+6. **Checklists - Audit checklist**
+
+On this page the auditor can work with checklists of contracting authorities or tenders they have announced. Auditors can find, view, edit, export or delete the aforementioned checklists.
+
+_Figure 16 Checklists - Audit checklist_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Audit%20checklist.png)
+
+7. **Help - User's guide**
+
+User's guide contains information such as: the components, methodology and data sources of the analytical application, as well as the description of the automatic risk indicators. It is also intended to help users in conducting of the risk assessment and setting up its parameters.
+
+_Figure 17 Help - User's guide_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/User's%20guide.png)
