@@ -93,3 +93,11 @@ User's guide contains information such as: the components, methodology and data 
 _Figure 17 Help - User's guide_
 
 ![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/User's%20guide.png)
+
+8. **Help - Video materials**
+
+A number of videos on how to use the application is available on this page.
+
+_Figure 18 Help - Video materials_
+
+![](https://github.com/DPAteam/Kyrgyz-Republic-Developing-and-Piloting-of-New-Audit-Methodology-for-Electronic-Public-Tenders/blob/master/Figures/Data-Driven%20Risk-Based%20analytical%20application/Video_materials.png)
