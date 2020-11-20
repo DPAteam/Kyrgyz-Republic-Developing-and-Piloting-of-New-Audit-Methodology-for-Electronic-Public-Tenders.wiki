@@ -14,6 +14,8 @@ Therefore, introducing audit procedures for eProcurement tenders requires a care
 
 Globally, several countries have successfully developed and implemented eProcurement audit; however, these include mainly Latin American region countries, with EBRD countries having no direct access to their international good practice. A technical cooperation proposal has therefore been developed by the EBRD, to design a new audit methodology for digitally conducted public procurements that is suitable for EBRD countries, to develop online tools for auditors to implement this methodology and to pilot methodology and tools in selected EBRD countries of operations. 
 
+Kyrgyz Republic introduced electronic public procurement platform in 2015 but audit of public procurement procedures remained unchanged. It was manual, based on the review of procurement records printed out of the eProcurement system and interviewing contracting entities. National Chamber of Accounts recognised a need to rethink how their auditors work and redesign the auditing process of public procurement to benefit from availability of machine-readable data in the national eProcurement system that is  mandatory for all public sector entities as well as some state-owned enterprises (SOE). Working with the EBRD Legal Transition Programme, a pilot project was designed to support transformation to the e-audit process for public procurement. The objective was to design a new approach and digital tools and pilot an e-audit process for public procurement to later expand the to other sectors of government.
+
 ## Objectives of the project
 ------
 - To design a new model audit methodology for digital public procurement based on [OECD](https://www.oecd.org) guidance and international best practice;
